@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- A sheet of paper with a folded corner. -->
+    <path
+        android:fillColor="#FFF6F2EA"
+        android:pathData="M38,30 L62,30 L74,42 L74,76 Q74,78 72,78 L38,78 Q36,78 36,76 L36,32 Q36,30 38,30 Z" />
+    <path
+        android:fillColor="#FFECC9BD"
+        android:pathData="M62,30 L74,42 L64,42 Q62,42 62,40 Z" />
+    <path
+        android:fillColor="#FF17181C"
+        android:pathData="M43,50 h24 v3 h-24 Z M43,58 h24 v3 h-24 Z M43,66 h15 v3 h-15 Z" />
+</vector>

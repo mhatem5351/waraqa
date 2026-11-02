@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_close">إغلاق الكاميرا</string>
+    <string name="capture_shutter">التقاط صورة</string>
+    <string name="capture_auto_on">تلقائي</string>
+    <string name="capture_auto_off">التلقائي متوقف</string>
+    <string name="capture_auto_on_description">الالتقاط التلقائي مفعّل. انقر مرتين لإيقافه.</string>
+    <string name="capture_auto_off_description">الالتقاط التلقائي متوقف. انقر مرتين لتفعيله.</string>
+    <string name="capture_torch_on">إطفاء الفلاش</string>
+    <string name="capture_torch_off">تشغيل الفلاش</string>
+    <string name="capture_done">تم</string>
+    <plurals name="capture_done_description">
+        <item quantity="zero">تم، لا توجد صفحات</item>
+        <item quantity="one">تم، صفحة واحدة</item>
+        <item quantity="two">تم، صفحتان</item>
+        <item quantity="few">تم، %d صفحات</item>
+        <item quantity="many">تم، %d صفحة</item>
+        <item quantity="other">تم، %d صفحة</item>
+    </plurals>
+    <plurals name="capture_stack_description">
+        <item quantity="zero">لا توجد صفحات ممسوحة</item>
+        <item quantity="one">مراجعة الصفحة الممسوحة</item>
+        <item quantity="two">مراجعة الصفحتين الممسوحتين</item>
+        <item quantity="few">مراجعة %d صفحات ممسوحة</item>
+        <item quantity="many">مراجعة %d صفحة ممسوحة</item>
+        <item quantity="other">مراجعة %d صفحة ممسوحة</item>
+    </plurals>
+    <string name="capture_zoom_value">%.1f×</string>
+
+    <string name="capture_hint_low_light">الإضاءة ضعيفة، هل تشغّل الفلاش؟</string>
+    <string name="capture_hint_fit_page">اجعل الصفحة كاملة داخل الإطار</string>
+    <string name="capture_hint_move_closer">اقترب أكثر</string>
+    <string name="capture_hint_hold_still">ثبّت الهاتف</string>
+    <string name="capture_hint_next_page">تم الالتقاط. اعرض الصفحة التالية</string>
+    <string name="capture_save_failed">تعذّر حفظ هذه الصفحة. حاول مرة أخرى.</string>
+    <string name="capture_retaking">إعادة التقاط الصفحة %d</string>
+    <string name="capture_retake_cancel">إلغاء</string>
+
+    <string name="batch_title">الصفحات الممسوحة</string>
+    <string name="batch_page_number">صفحة %d</string>
+    <string name="batch_delete">حذف الصفحة %d</string>
+    <string name="batch_retake">إعادة التقاط الصفحة %d</string>
+    <string name="batch_close">إغلاق</string>
+
+    <plurals name="leave_title">
+        <item quantity="zero">لا توجد صفحات للاحتفاظ بها</item>
+        <item quantity="one">هل تحتفظ بهذه الصفحة؟</item>
+        <item quantity="two">هل تحتفظ بهاتين الصفحتين؟</item>
+        <item quantity="few">هل تحتفظ بهذه الصفحات الـ %d؟</item>
+        <item quantity="many">هل تحتفظ بهذه الـ %d صفحة؟</item>
+        <item quantity="other">هل تحتفظ بهذه الـ %d صفحة؟</item>
+    </plurals>
+    <string name="leave_body">أنهِ المسح بما التقطته، أو تجاهله نهائيًا.</string>
+    <string name="leave_keep">احتفاظ</string>
+    <string name="leave_discard">تجاهل</string>
+
+    <string name="permission_title">يحتاج «ورقة» إلى الكاميرا للمسح</string>
+    <string name="permission_body">تُمسح الصفحات على هذا الهاتف وتبقى عليه. لا يُرفع أي شيء، وليس لدى «ورقة» اتصال بالإنترنت.</string>
+    <string name="permission_allow">السماح بالكاميرا</string>
+    <string name="permission_denied_body">إذن الكاميرا متوقف لتطبيق «ورقة». يمكنك تفعيله من الإعدادات ضمن الأذونات، ثم العودة مباشرة.</string>
+    <string name="permission_open_settings">فتح الإعدادات</string>
+    <string name="permission_not_now">ليس الآن</string>
+
+    <string name="camera_error_title">الكاميرا غير متاحة</string>
+    <string name="camera_error_body">قد يكون تطبيق آخر يستخدمها. أغلق ذلك التطبيق وحاول مرة أخرى.</string>
+    <string name="camera_error_retry">إعادة المحاولة</string>
+</resources>

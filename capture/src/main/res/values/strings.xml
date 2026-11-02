@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="capture_close">Close camera</string>
+    <string name="capture_shutter">Take photo</string>
+    <string name="capture_auto_on">Auto</string>
+    <string name="capture_auto_off">Auto off</string>
+    <string name="capture_auto_on_description">Automatic capture is on. Double tap to turn it off.</string>
+    <string name="capture_auto_off_description">Automatic capture is off. Double tap to turn it on.</string>
+    <string name="capture_torch_on">Turn torch off</string>
+    <string name="capture_torch_off">Turn torch on</string>
+    <string name="capture_done">Done</string>
+    <plurals name="capture_done_description">
+        <item quantity="one">Done, %d page</item>
+        <item quantity="other">Done, %d pages</item>
+    </plurals>
+    <plurals name="capture_stack_description">
+        <item quantity="one">Review %d scanned page</item>
+        <item quantity="other">Review %d scanned pages</item>
+    </plurals>
+    <string name="capture_zoom_value">%.1f×</string>
+
+    <string name="capture_hint_low_light">Low light, turn on the torch?</string>
+    <string name="capture_hint_fit_page">Fit the whole page in view</string>
+    <string name="capture_hint_move_closer">Move closer</string>
+    <string name="capture_hint_hold_still">Hold still</string>
+    <string name="capture_hint_next_page">Captured. Show the next page</string>
+    <string name="capture_save_failed">Couldn\'t save that page. Try again.</string>
+    <string name="capture_retaking">Retaking page %d</string>
+    <string name="capture_retake_cancel">Cancel</string>
+
+    <string name="batch_title">Scanned pages</string>
+    <string name="batch_page_number">Page %d</string>
+    <string name="batch_delete">Delete page %d</string>
+    <string name="batch_retake">Retake page %d</string>
+    <string name="batch_close">Close</string>
+
+    <plurals name="leave_title">
+        <item quantity="one">Keep this page?</item>
+        <item quantity="other">Keep these %d pages?</item>
+    </plurals>
+    <string name="leave_body">Finish the scan with what you captured, or discard it for good.</string>
+    <string name="leave_keep">Keep</string>
+    <string name="leave_discard">Discard</string>
+
+    <string name="permission_title">Waraqa needs your camera to scan</string>
+    <string name="permission_body">Pages are scanned on this phone and stay here. Nothing is uploaded, and Waraqa has no internet access.</string>
+    <string name="permission_allow">Allow camera</string>
+    <string name="permission_denied_body">Camera access is turned off for Waraqa. You can turn it back on in Settings under Permissions, then come straight back.</string>
+    <string name="permission_open_settings">Open Settings</string>
+    <string name="permission_not_now">Not now</string>
+
+    <string name="camera_error_title">The camera isn\'t available</string>
+    <string name="camera_error_body">Another app may be using it. Close that app and try again.</string>
+    <string name="camera_error_retry">Try again</string>
+</resources>

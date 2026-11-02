@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ورقة</string>
+    <string name="masthead">ورقة</string>
+    <string name="masthead_counterpart">Waraqa</string>
+    <string name="default_title">مسح ضوئي %1$s</string>
+
+    <string name="action_scan">مسح ضوئي</string>
+    <string name="action_gallery">المعرض</string>
+    <string name="action_search">بحث</string>
+    <string name="action_settings">الإعدادات</string>
+    <string name="action_back">رجوع</string>
+    <string name="action_close">إغلاق</string>
+    <string name="action_undo">تراجع</string>
+    <string name="action_retry">حاول مجددًا</string>
+    <string name="action_share">مشاركة</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_rename">إعادة تسمية</string>
+    <string name="action_done">تم</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_open">فتح</string>
+
+    <plurals name="document_count">
+        <item quantity="zero">لا مستندات</item>
+        <item quantity="one">مستند واحد</item>
+        <item quantity="two">مستندان</item>
+        <item quantity="few">%d مستندات</item>
+        <item quantity="many">%d مستندًا</item>
+        <item quantity="other">%d مستند</item>
+    </plurals>
+    <plurals name="page_count">
+        <item quantity="zero">لا صفحات</item>
+        <item quantity="one">صفحة واحدة</item>
+        <item quantity="two">صفحتان</item>
+        <item quantity="few">%d صفحات</item>
+        <item quantity="many">%d صفحة</item>
+        <item quantity="other">%d صفحة</item>
+    </plurals>
+    <plurals name="ocr_running">
+        <item quantity="zero">اكتملت قراءة النص</item>
+        <item quantity="one">جارٍ قراءة النص، بقيت صفحة واحدة</item>
+        <item quantity="two">جارٍ قراءة النص، بقيت صفحتان</item>
+        <item quantity="few">جارٍ قراءة النص، بقيت %d صفحات</item>
+        <item quantity="many">جارٍ قراءة النص، بقيت %d صفحة</item>
+        <item quantity="other">جارٍ قراءة النص، بقيت %d صفحة</item>
+    </plurals>
+    <plurals name="selected_count">
+        <item quantity="zero">لم يُحدَّد شيء</item>
+        <item quantity="one">مستند واحد محدَّد</item>
+        <item quantity="two">مستندان محدَّدان</item>
+        <item quantity="few">%d مستندات محدَّدة</item>
+        <item quantity="many">%d مستندًا محدَّدًا</item>
+        <item quantity="other">%d مستند محدَّد</item>
+    </plurals>
+    <plurals name="deleted_documents">
+        <item quantity="zero">لم يُحذف شيء</item>
+        <item quantity="one">حُذف المستند</item>
+        <item quantity="two">حُذف مستندان</item>
+        <item quantity="few">حُذفت %d مستندات</item>
+        <item quantity="many">حُذف %d مستندًا</item>
+        <item quantity="other">حُذف %d مستند</item>
+    </plurals>
+    <plurals name="import_some_failed">
+        <item quantity="zero">قُرئت كل الصور</item>
+        <item quantity="one">تعذّرت قراءة صورة واحدة فتم تخطّيها</item>
+        <item quantity="two">تعذّرت قراءة صورتين فتم تخطّيهما</item>
+        <item quantity="few">تعذّرت قراءة %d صور فتم تخطّيها</item>
+        <item quantity="many">تعذّرت قراءة %d صورة فتم تخطّيها</item>
+        <item quantity="other">تعذّرت قراءة %d صورة فتم تخطّيها</item>
+    </plurals>
+
+    <string name="card_description">%1$s، %2$s، %3$s</string>
+    <string name="card_selected">محدَّد</string>
+    <string name="dateline_separator">" · "</string>
+    <string name="empty_title">لا شيء على الورق بعد</string>
+    <string name="empty_body">اضغط الختم لتصوير صفحتك الأولى. ستبقى على هذا الهاتف.</string>
+    <string name="empty_hint">لديك صور جاهزة؟ أحضرها من المعرض.</string>
+    <string name="search_hint">ابحث في العناوين ونص الصفحات</string>
+    <string name="search_no_results">لا نتائج لـ «%1$s»</string>
+    <string name="search_prompt">يجد الكلمات داخل مستنداتك أيضًا، بالعربية والإنجليزية.</string>
+    <string name="search_clear">حذف نص البحث</string>
+    <string name="search_failed">لم ينجح البحث هذه المرة. حاول مجددًا.</string>
+    <string name="importing">جارٍ استيراد %1$d من %2$d</string>
+    <string name="saving_pages">جارٍ حفظ صفحاتك</string>
+    <string name="rename_title">إعادة تسمية المستند</string>
+    <string name="renamed">غُيّر الاسم</string>
+    <string name="page_deleted">حُذفت الصفحة</string>
+
+    <string name="review_page_of">صفحة %1$d من %2$d</string>
+    <string name="review_title_description">عنوان المستند. اضغط للتعديل.</string>
+    <string name="review_page_description">صفحة %1$d</string>
+    <string name="tool_crop">قص</string>
+    <string name="tool_rotate">تدوير</string>
+    <string name="tool_filter">مرشّح</string>
+    <string name="tool_retake">إعادة تصوير</string>
+    <string name="tool_delete">حذف</string>
+    <string name="tool_add">إضافة</string>
+    <string name="tool_text">النص</string>
+    <string name="move_earlier">نقل الصفحة إلى الأمام</string>
+    <string name="move_later">نقل الصفحة إلى الخلف</string>
+
+    <string name="share_pdf">مشاركة PDF</string>
+    <string name="share_preparing">جارٍ التجهيز</string>
+    <string name="export_options">خيارات PDF أخرى</string>
+    <string name="export_title">خيارات PDF</string>
+    <string name="export_quality">الجودة</string>
+    <string name="quality_small">صغير</string>
+    <string name="quality_balanced">متوازن</string>
+    <string name="quality_high">عالٍ</string>
+    <string name="size_estimate">نحو %1$s</string>
+    <string name="save_downloads">حفظ في التنزيلات</string>
+    <string name="save_as">حفظ باسم…</string>
+    <string name="saved_downloads">حُفظ في التنزيلات</string>
+    <string name="saved_file">حُفظ ملف PDF</string>
+    <string name="post_share_title">ملف PDF جاهز. ما التالي؟</string>
+    <string name="new_scan">مسح ضوئي جديد</string>
+    <string name="share_again">مشاركة مرة أخرى</string>
+    <string name="chooser_title">مشاركة PDF</string>
+
+    <string name="filter_auto">تلقائي</string>
+    <string name="filter_original">الأصلي</string>
+    <string name="filter_colour">ألوان</string>
+    <string name="filter_grey">رمادي</string>
+    <string name="filter_bw">أبيض وأسود</string>
+    <string name="filter_apply_all">تطبيق على كل الصفحات</string>
+    <string name="filter_applied_all">طُبّق المرشّح على كل الصفحات</string>
+    <string name="filter_close">إغلاق المرشّحات</string>
+
+    <string name="add_title">إضافة صفحات</string>
+    <string name="add_camera">المسح بالكاميرا</string>
+    <string name="add_gallery">الاختيار من المعرض</string>
+
+    <string name="ocr_title">نص هذه الصفحة</string>
+    <string name="ocr_copy">نسخ</string>
+    <string name="ocr_copied">نُسخ النص</string>
+    <string name="ocr_clip_label">نص ممسوح</string>
+    <string name="ocr_pending">ما زالت قراءة هذه الصفحة جارية. سيظهر النص هنا عند اكتمالها.</string>
+    <string name="ocr_empty">لم يُعثر على نص في هذه الصفحة.</string>
+    <string name="ocr_failed">تعذّرت قراءة نص هذه الصفحة.</string>
+
+    <string name="crop_title">قص</string>
+    <string name="crop_auto">تحديد تلقائي</string>
+    <string name="crop_none">بلا قص</string>
+    <string name="crop_canvas_description">حدود الصفحة. اسحب زاوية أو حافة لضبطها.</string>
+    <string name="crop_not_found">لم يُعثر على حواف الصفحة. اسحب الزوايا بنفسك.</string>
+    <string name="crop_invalid">لا يمكن استخدام هذا الإطار. اسحب الزوايا لتكوين شكل رباعي بسيط.</string>
+    <string name="crop_load_failed">تعذّر فتح الصورة الأصلية.</string>
+
+    <string name="settings_title">الإعدادات</string>
+    <string name="settings_theme">المظهر</string>
+    <string name="theme_system">النظام</string>
+    <string name="theme_light">فاتح</string>
+    <string name="theme_dark">داكن</string>
+    <string name="settings_quality">جودة PDF الافتراضية</string>
+    <string name="settings_auto_capture">الالتقاط التلقائي</string>
+    <string name="settings_auto_capture_body">تلتقط الكاميرا الصورة بنفسها عندما تثبت الصفحة.</string>
+    <string name="setting_on">تشغيل</string>
+    <string name="setting_off">إيقاف</string>
+    <string name="settings_language">لغة التطبيق</string>
+    <string name="settings_language_body">تتبع لغة هاتفك، أو اختر لغة لتطبيق ورقة وحده.</string>
+    <string name="about_statement">بلا إعلانات. بلا إنترنت. بلا حساب.</string>
+    <string name="about_body">لا يملك تطبيق ورقة إذن الوصول إلى الإنترنت، فلا تغادر مستنداتك هذا الهاتف إلا إذا شاركتها بنفسك.</string>
+    <string name="about_version">الإصدار %1$s</string>
+
+    <string name="error_load_page">تعذّر تحميل هذه الصفحة.</string>
+    <string name="error_save">تعذّر حفظ صفحاتك. ربما تكون مساحة التخزين غير كافية.</string>
+    <string name="error_edit">تعذّر حفظ هذا التعديل. حاول مجددًا.</string>
+    <string name="error_delete">تعذّر الحذف. حاول مجددًا.</string>
+    <string name="error_export">تعذّر إنشاء ملف PDF. تحقق من المساحة الفارغة وحاول مجددًا.</string>
+    <string name="error_import">تعذّرت قراءة هذه الصور.</string>
+    <string name="error_no_share_target">لا يوجد تطبيق على هذا الهاتف يستقبل ملف PDF.</string>
+    <string name="error_no_pdf_viewer">لا يوجد تطبيق على هذا الهاتف يفتح ملف PDF.</string>
+</resources>
