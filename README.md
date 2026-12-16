@@ -41,6 +41,10 @@ The Gradle wrapper downloads from a mirror because `services.gradle.org` was ver
 
 ## Licensing
 
-This project is for personal use. Some bundled components have restrictive or unclear terms, including the FairScan segmentation model, which is GPL-licensed and trained on a non-commercial dataset. Check them before distributing the app.
+Waraqa is free software under the [GNU General Public License v3.0](LICENSE). You can use, change and share it, and anything you distribute that is built on it must stay under the same licence.
+
+GPL-3.0 matches the bundled [FairScan](https://github.com/pynicolas/FairScan) segmentation model (`detect/src/main/assets/document_segmentation.tflite`), which is GPL-3.0. That model was trained on the FairScan dataset, whose terms don't allow commercial use, so check them before using Waraqa commercially.
+
+Other bundled components keep their own licences: the PP-OCRv5 models (Apache-2.0) and ONNX Runtime (MIT).
 
 See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the design and [ocr/README.md](ocr/README.md) for rebuilding the OCR runtime.
